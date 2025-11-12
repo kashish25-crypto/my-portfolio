@@ -1,0 +1,370 @@
+* {
+    padding: 0;
+    margin: 0;
+    text-decoration: none;
+    box-sizing: border-box;
+    font-family: 'poppins', sans-serif;
+    
+
+
+}
+
+#header {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    padding: 20px 120px;
+    background:rgb(0,0,0);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+}
+.logo{
+font-size: 25px;
+color: white;
+font-weight: 600;
+transition: 0.3s ease;
+}
+
+.logo:hover {
+    color: skyblue;
+    text-shadow: 0 0 25px skyblue,0 0 50px skyblue;
+    transform: scale(1.1);
+}
+
+
+  span{
+    
+    color:skyblue;
+
+ }
+
+.navbar a {
+    font-size: 18px;
+    color: white;
+    font-weight: bold;
+    border-bottom :3px solid transparent;
+    transition: 0.3s ease;
+    margin-left: 30px;
+    
+}
+.navbar a:hover,
+.navbar a.active {
+    color: skyblue;
+    border-bottom: 3px solid transparent;
+}
+
+.contact{
+    padding: 10px 28px;
+    background-color: white;
+    color: black;
+    border: 2px solid transparent;
+    font-size: 18px;
+    font-weight: bold;
+    transition: 0.3s ease;
+    border-radius: 8px;
+    letter-spacing: 1px;
+    
+} 
+
+.contact:hover {
+    background-color: skyblue;
+    box-shadow: 0 0 25px skyblue;
+    color: white;
+
+}
+#home{
+    width:100%;
+    min-height: 90vh;
+    background: rgb(241, 241, 241);
+    display: flex;
+    align-items: center;
+    padding: 120px 12% 30px;
+    justify-content: space-between;
+    margin-bottom: 20px;
+    box-sizing: border-box;
+} 
+ .home-content{
+    flex:1;
+ }
+   
+.home-content h3{
+    font-size: 30px;
+    margin-bottom:15px;
+}
+.home-content h1{
+    font-size: 45px;
+   
+}
+.home-content p{
+    font-size: 18px;
+    margin-top:10px;
+    line-height: 1.5;
+}
+.img-box{
+    flex: 1;
+    display: flex;
+    justify-content: flex-end;
+}
+.img-box img{
+    height: 55vh;
+    width: 40vh;
+    border: 4px solid black;
+    border-radius: 99px;
+    padding: 5px;
+    object-fit: cover;
+  
+    
+}
+#about{
+    min-height: 100vh;
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items:center ;
+    padding:60px 12%;
+    gap:40px;
+    background-color: black;
+    box-sizing: border-box;
+
+
+}
+.about-img img{
+    height: 55vh;
+    width: 40vh;
+    border: 4px solid white;
+    border-radius: 99px;
+    padding: 5px;
+    object-fit: cover;
+  
+    
+}
+.about-content{
+    color:white;
+    max-width:800px ;
+}
+.about-content h1{
+    
+    font-size: 40px;
+    text-align: center;
+}
+.about-content h2{
+    font-size: 28px;
+    margin: 10px 0;
+     
+}
+.about-content p{
+    font-size: 25px;
+  line-height: 1.2;
+}
+#education{
+     height: 80vh;
+    width: 100%;
+    display: flex;
+    align-items:center ;
+    flex-direction: column;
+    background-color: white;
+    padding: 60px 12%;
+    box-sizing: border-box;
+}
+.edu{
+    font-size: 28px;
+    margin:50px;
+    align-items: center;
+    
+    
+}
+.about-education{
+display: flex;
+align-items: center;
+flex-direction: column;
+
+}
+.about-education h2{
+    font-size: 25px;
+    margin:10px 0;
+}
+.about-education p{
+    font-size: 18px;
+    padding: 10px;
+    text-align: center;
+}
+#skill {
+    height: 90vh;
+    width: 100%;
+    background-color: black;
+    color: white;
+    padding: 60px 12%;
+   text-align: center;
+}
+.skill h1{
+   font-size: 45px;
+   margin: 50px;
+   
+}
+.skill-img img{
+    height: 50vh;
+    width: 90%;
+    border: 9px solid skyblue;
+    border-radius: 80px;
+    padding: 20px;
+    margin:0 auto;
+    display:block;
+    margin: 30px;
+}
+.about-skill{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+}
+.about-skill p{
+    font-size: 22px;
+    margin:30px;
+    
+}
+#project{
+   height:90vh;
+   width:100%;
+   text-align: center;
+   padding:  60px 12px;
+}
+.project h1{
+    font-size: 45px;
+    padding-top:50px;
+   
+}
+.project img{
+width: 100%;
+height: 65vh;
+border: 6px solid skyblue;
+border-radius: 1px;
+}
+#contact{
+    min-height: 40vh;
+    width: 100%;
+    text-align: center;
+    padding: 60px 12%;
+    background:black;
+}
+
+.submit h1{
+     font-size: 45px;
+     margin: 30px;
+     padding: 20px;
+     color:black;
+   
+}
+.contact h2 {
+    font-size: 28px;
+    margin-bottom: 15px;
+    color: white;
+}
+
+.contact form{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 15px;
+    max-width: 400px;
+    margin: 0 auto;
+}
+.contact input,
+.contact textarea{
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    font-size: 16px;
+    box-sizing: border-box;
+}
+.contact button{
+    padding:10px 25px;
+    border: 4px solid skyblue;
+    border-radius: 8px;
+    background-color:white ;
+    color: black;
+    font-size: 16px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+.contact button:hover{
+    background-color:skyblue;
+    color: white;
+}
+
+
+#footer {
+    color: white;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    padding: 10px 0;
+    background-color:rgb(0,0,0);
+    text-align: center;
+    font-size: 18px;
+    position:sticky;
+}
+@media (max-width: 768px){
+#header{
+    flex-direction:row;
+    text-align:center;
+    padding: 15px 5px;
+    height:20vh ;
+}
+.navbar a{
+    display: block;
+    margin: 1px 0;
+    font-size: 15px;
+    
+  }  
+
+#home{
+    flex-direction: column;
+    text-align: center;
+    padding: 100px 60px 30px;
+   } 
+.img-box{
+    justify-content: center;
+}
+#about{
+    flex-direction: column;
+    text-align: center;
+    padding: 40px 60px;
+}
+.about-content h1{
+    font-size: 30px;
+}
+.about-content p{
+    font-size: 18px;
+}
+#eduation, #skill, #project, #contact{
+    padding: 40px 6px;
+}
+.contact form{
+    width: 100%;
+    padding: 0 10px;
+}
+.skill-img img{
+    width: 90%;
+    height: auto;
+}
+ }
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
